@@ -43,4 +43,12 @@ Needs Windows and Node 24 or newer.
 - Only files directly inside a chosen folder are sorted, not files in its subfolders.
 - Network folders, whole drives, and Windows and program folders are refused.
 
-Fonts are under the SIL Open Font License; the texts are in `src/ui/shared/fonts/`.
+## Privacy
+
+Cubbyfold does not send anything over the internet. Its rules and the list of moves it made stay on your PC, in `%APPDATA%\cubbyfold`.
+Uninstalling leaves that folder in place; delete it yourself if you no longer want the history.
+
+## Licence
+
+Cubbyfold's own code is under the [MIT licence](LICENSE). The fonts are under the SIL Open Font License; the texts are in `src/ui/shared/fonts/`.
+The installer also contains Electron and Chromium, whose licences are installed beside the app.

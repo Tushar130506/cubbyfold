@@ -4,6 +4,7 @@
   "version": "0.1.1",
   "description": "Sorts Windows folders by your rules and undoes any move.",
   "author": "Cubbyfold",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "main": "src/main.js",
@@ -19,7 +20,8 @@
     "compression": "maximum",
     "files": [
       "src/**/*",
-      "package.json"
+      "package.json",
+      "LICENSE"
     ],
     "directories": {
       "output": "dist",
