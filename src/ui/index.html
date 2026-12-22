@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'">
+<title>Cubbyfold</title>
+<link rel="stylesheet" href="shared/tokens.css"><link rel="stylesheet" href="ui.css">
+<script src="ui.js" defer></script>
+</head>
+<body>
+<aside class="side">
+  <p class="brand">Cubbyfold</p>
+  <nav aria-label="Folders"><ul id="folders"></ul></nav>
+  <button class="btn btn--small" id="add" type="button">Add a folder</button>
+  <div class="side__foot">
+    <label class="switch"><input type="checkbox" id="paused"><span>Pause automatic sorting</span></label>
+    <label class="switch" id="login-row"><input type="checkbox" id="login"><span>Start with Windows</span></label>
+  </div>
+</aside>
+<main id="main" tabindex="-1"></main>
+<p class="note" id="note" role="status" hidden></p>
+</body>
+</html>

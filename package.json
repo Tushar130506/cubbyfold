@@ -1,0 +1,55 @@
+{
+  "name": "cubbyfold",
+  "productName": "Cubbyfold",
+  "version": "0.1.1",
+  "description": "Sorts Windows folders by your rules and undoes any move.",
+  "author": "Cubbyfold",
+  "private": true,
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "sync": "node scripts/sync-engine.js",
+    "start": "npm run sync && electron .",
+    "test": "npm run sync && node --test \"test/*.test.js\"",
+    "dist": "npm run sync && electron-builder --win --x64 --publish never"
+  },
+  "build": {
+    "appId": "app.cubbyfold.desktop",
+    "afterPack": "scripts/trim.cjs",
+    "compression": "maximum",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "electronLanguages": [
+      "en-US"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "Cubbyfold-Setup-${version}.exe",
+      "deleteAppDataOnUninstall": false
+    },
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true
+    }
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  }
+}
