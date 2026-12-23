@@ -18,6 +18,7 @@
     "appId": "app.cubbyfold.desktop",
     "afterPack": "scripts/trim.cjs",
     "compression": "maximum",
+    "publish": null,
     "files": [
       "src/**/*",
       "package.json",
@@ -53,5 +54,13 @@
   "devDependencies": {
     "electron": "45.8.2",
     "electron-builder": "26.18.0"
+  },
+  "overrides": {
+    "tar": "8.1.12",
+    "minimatch@^9.0.3": "11.0.22",
+    "app-builder-lib": {
+      "semver": "7.8.6",
+      "minimatch": "11.0.22"
+    }
   }
 }
